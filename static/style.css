@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* font-family: Arial, sans-serif; */
+    background-color: #f5f5f5;
+}
+
+form {
+    /* display: flex;
+    flex-direction: column; */
+    /* gap: 10px; */
+    width: 350px;
+}
+
+input,
+select,
+button {
+    padding: 5px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+.btn {
+    background-color: green;
+    color: white;
+    padding: 8px 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: rgb(215, 5, 5);
+}
+
+
+.viewbtn {
+    background-color: rgba(23, 5, 160, 0.852);
+
+}
